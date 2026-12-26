@@ -1,5 +1,5 @@
 # Autonomous Text-to-SQL & BI Copilot
-##Live Demo
+## Live Demo
 https://autonomous-sql-bi-copilot-r8rzfbczsw93mdfecvzmxg.streamlit.app/
 
 Production-grade AI Engineering system that turns natural-language business questions into **safe, read-only SQLite queries**, **self-heals errors via LangGraph**, and returns **executive-ready insights with interactive Plotly visualizations** in a Streamlit UI.
